@@ -1,0 +1,5 @@
+# Name,   Type, SubType, Offset,   Size, Flags
+nvs,      data, nvs,     0xA000,   20K,
+phy_init, data, phy,     0xF000,   4K,
+factory,  app,  factory, 0x010000, 8000K,
+coco_det, data, 0x40,    0x7E0000, 8000K,

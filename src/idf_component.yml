@@ -1,0 +1,7 @@
+dependencies:
+  espressif/coco_detect:
+    version: "~0.4.3"
+  espressif/esp32-camera:
+    version: "*"
+  espressif/led_strip:
+    version: "~3.1.1"

@@ -1,0 +1,3 @@
+#pragma once
+
+static constexpr char kInSightPage[] = R"INSIGHT_PAGE(@INSIGHT_PAGE@)INSIGHT_PAGE";
