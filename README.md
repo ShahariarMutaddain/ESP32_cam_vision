@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/29f21e41-4899-4984-ab17-e4b161a40b14
+
+
+
 # ESP32-S3 InSight Camera
 
 **InSight** is a self-contained Wi-Fi camera and object-recognition system that runs entirely on an **ESP32-S3 N16R8** microcontroller board. When powered on, the board creates its own Wi-Fi hotspot, serves a lightweight web app directly from flash memory, captures live `320 x 240` JPEG video, and runs an **Espressif YOLO11n COCO** neural network locally to detect 80 everyday object categories (people, bottles, chairs, cars, etc.).
